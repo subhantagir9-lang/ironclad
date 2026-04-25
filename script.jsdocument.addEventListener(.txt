@@ -1,0 +1,16 @@
+script.jsdocument.addEventListener('DOMContentLoaded', () => {
+    // Mobile Menu Toggle
+    const hamburger = document.querySelector('.hamburger');
+            // Simulate API call
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+                btn.style.backgroundColor = '#28a745';
+                btn.style.borderColor = '#28a745';
+                btn.style.color = 'white';
+                btn.style.backgroundColor = '#D4AF37'; // Gold
+                btn.style.borderColor = '#D4AF37';
+                btn.style.color = '#000';
+                contactForm.reset();
+                setTimeout(() => {
+    }
+});

@@ -1,0 +1,245 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONCLAD FITNESS | Push Your Limits</title>
+    <meta name="description" content="Join Ironclad Fitness today. State of the art equipment, expert trainers, and a community that pushes you to your limits.">
+    <title>IRONCLAD FITNESS | Premium Gym in Lahore</title>
+    <meta name="description" content="Join Ironclad Fitness today. State of the art equipment, expert trainers, and a premium black and gold environment in Gulberg III, Lahore.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+            <a href="#" class="logo">IRON<span>CLAD</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#plans">Memberships</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+    <section id="home" class="hero" style="background: url('https://placehold.jp/111111/d4af37/1920x1080.png?text=Luxury%20Gym%20Hero%20Image') no-repeat center center/cover;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>UNLEASH YOUR<br><span class="highlight">TRUE POTENTIAL</span></h1>
+            <p>State-of-the-art equipment, world-class trainers, and a community built on grit. Stop making excuses and start making progress.</p>
+            <p>Experience luxury fitness with state-of-the-art equipment, world-class trainers, and an exclusive community in the heart of Lahore.</p>
+            <div class="hero-buttons">
+                <a href="#plans" class="btn btn-primary">Join Now</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+                <a href="#services" class="btn btn-secondary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+    <!-- About/Features Section -->
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>OUR <span class="highlight">SERVICES</span></h2>
+                <p>Comprehensive fitness programs tailored to push your limits and achieve your goals.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-dumbbell service-icon"></i>
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and increase raw power with our extensive free weights and specialized machines.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-heartbeat service-icon"></i>
+                    <h3>Cardio</h3>
+                    <p>Boost your endurance with top-tier treadmills, ellipticals, and stationary bikes equipped with interactive screens.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-running service-icon"></i>
+                    <h3>Crossfit</h3>
+                    <p>High-intensity functional movements designed to improve overall athletic performance and agility.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-fire service-icon"></i>
+                    <h3>HIIT Classes</h3>
+                    <p>Burn fat fast with expertly guided High-Intensity Interval Training sessions in a motivating group environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>WHY CHOOSE <span class="highlight">IRONCLAD</span></h2>
+                <p>We are more than just a gym. We are an iron forging facility.</p>
+                <h2>ABOUT <span class="highlight">US</span></h2>
+                <p>A premium motivating environment suitable for the local community of fitness enthusiasts.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-dumbbell feature-icon"></i>
+                    <h3>Elite Equipment</h3>
+                    <p>Access to top-tier free weights, machines, and functional training gear.</p>
+                    <i class="fas fa-crown feature-icon"></i>
+                    <h3>Premium Environment</h3>
+                    <p>Experience a luxurious Black and Gold aesthetic that motivates you to train harder.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users feature-icon"></i>
+                    <h3>Expert Trainers</h3>
+                    <p>Certified coaches dedicated to helping you crush your fitness goals.</p>
+                    <p>Certified coaches dedicated to helping you crush your fitness goals with personalized guidance.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-clock feature-icon"></i>
+                    <h3>24/7 Access</h3>
+                    <p>Train on your own schedule. Our doors are never closed to members.</p>
+                    <h3>Flexible Hours</h3>
+                    <p>Extended operational hours to fit perfectly into your busy lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>GYM <span class="highlight">GALLERY</span></h2>
+                <p>Take a look at our clean, modern, and state-of-the-art facility.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Gym%20Image" alt="Gym Equipment">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Workout%20Environment" alt="Workout Environment">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Heavy%20Weights" alt="Heavy Weights">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Cardio%20Area" alt="Cardio Area">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Functional%20Training" alt="Functional Training">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.jp/111111/d4af37/800x600.png?text=Dumbbell%20Rack" alt="Dumbbell Rack">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Memberships Section -->
+    <section id="plans" class="memberships">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>MEMBERSHIP <span class="highlight">PLANS</span></h2>
+                <p>Choose the plan that fits your goals and lifestyle.</p>
+                <p>Choose the package that fits your goals. Simple pricing, premium access.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>BASIC</h3>
+                        <div class="price"><span>$</span>29<span>/mo</span></div>
+                        <div class="price"><span>PKR</span>5,000<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Gym Access (Off-Peak)</li>
+                    <div class="badge">MOST POPULAR</div>
+                    <div class="card-header">
+                        <h3>PRO</h3>
+                        <div class="price"><span>$</span>49<span>/mo</span></div>
+                        <div class="price"><span>PKR</span>10,000<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> 24/7 Gym Access</li>
+                        <li><i class="fas fa-check"></i> Full Gym Access</li>
+                        <li><i class="fas fa-check"></i> Locker & Showers</li>
+                        <li><i class="fas fa-check"></i> All Group Classes</li>
+                        <li><i class="fas fa-times"></i> Personal Training</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Select Plan</a>
+                </div>
+                <!-- Elite Plan -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>ELITE</h3>
+                        <div class="price"><span>$</span>89<span>/mo</span></div>
+                        <div class="price"><span>PKR</span>15,000<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> 24/7 Gym Access</li>
+                        <li><i class="fas fa-check"></i> Full Gym Access</li>
+                        <li><i class="fas fa-check"></i> VIP Locker & Spa</li>
+                        <li><i class="fas fa-check"></i> Unlimited Classes</li>
+                        <li><i class="fas fa-check"></i> 2 PT Sessions / Month</li>
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>READY TO <span class="highlight">START?</span></h2>
+                <p>Drop us a message and our team will get back to you with all the details to get your membership started.</p>
+                <p>Drop us a message, hit us up on WhatsApp, or visit our premium facility in Lahore.</p>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Muscle Ave, Fitness City, FC 90210</span>
+                    <span>Gulberg III, Lahore, Pakistan</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+1 (555) 123-4567</span>
+                    <i class="fab fa-whatsapp"></i>
+                    <span>+92 300 1234567</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>join@ironcladfitness.com</span>
+                    <span>join@ironcladfitness.pk</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                
+                <div class="map-container" style="margin-top: 30px; border-radius: 4px; overflow: hidden; border: 1px solid var(--border-color);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13606.333918070388!2d74.33649666270634!3d31.50818296303254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919045a281729b7%3A0xc0fb1f2c2533c3f8!2sGulberg%20III%2C%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" placeholder="Your Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <select id="subject" required>
+                        <option value="" disabled selected>Select Subject</option>
+                        <option value="membership">Membership Inquiry</option>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">IRON<span>CLAD</span></a>
+                    <p>Forging strength, discipline, and community since 2024.</p>
+                    <p>Forging strength, discipline, and luxury since 2024.</p>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Ironclad Fitness. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
